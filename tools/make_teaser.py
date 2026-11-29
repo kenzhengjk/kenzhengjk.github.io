@@ -14,7 +14,7 @@ image) for a publication card from still images and/or video clips.
 Usage
   python3 tools/make_teaser.py --out assets/teasers/pair \\
       --clip "src/method.png=2.5#method" \\
-      --clip "src/plate.mp4@2#real robot · 2×" --clip "src/tower.mp4@4#4×" --clip "src/truck.mp4@5#5×"
+      --clip "src/plate.mp4@2#real robot · 2x" --clip "src/tower.mp4@4#4x" --clip "src/truck.mp4@5#5x"
 
   Spec:   PATH[{X,Y,W,H}][@SPEED][:START-END][=HOLD][#LABEL]
             {X,Y,W,H}   crop to this region (source pixels) first — e.g. a figure
@@ -24,7 +24,7 @@ Usage
             =HOLD       image: seconds to show it (default 2.5)
                         video: freeze the last frame this long, so the crossfade out
                         dissolves over the finished state instead of the final action
-            #LABEL      corner tag text for this segment (default: "N×" if sped up)
+            #LABEL      corner tag text for this segment (default: "Nx" if sped up)
   Writes: <out>.mp4 (H.264, faststart, no audio) and <out>.jpg (poster)
 
 Needs ffmpeg: uses $FFMPEG, else the `imageio-ffmpeg` package's bundled binary,
@@ -80,7 +80,7 @@ def parse_clip(spec):
     image = path.lower().endswith(IMAGE_EXT)
     speed = float(speed or 1)
     if label is None:
-        label = "" if image or speed == 1 else f"{speed:g}×"
+        label = "" if image or speed == 1 else f"{speed:g}x"
     region = f"crop={cw}:{ch}:{cx}:{cy}," if cw else ""
     hold = float(hold) if hold else (2.5 if image else 0.0)
     return {"path": path, "image": image, "region": region, "speed": speed, "hold": hold, "label": label,

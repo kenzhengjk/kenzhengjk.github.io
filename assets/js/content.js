@@ -58,7 +58,6 @@ window.SITE = {
 
   // Optional: link co-author names anywhere they appear in publications
   people: {
-    "Ken Zheng": "https://example.com",
     "Trevor Darrell": "https://people.eecs.berkeley.edu/~trevor/",
     "Roei Herzig": "https://roeiherz.github.io",
     "David M. Chan": "https://dchan.cc",
@@ -66,12 +65,20 @@ window.SITE = {
     "Dawn Song": "https://dawnsong.io",
     "Yiyou Sun": "https://sunyiyou.github.io", 
     "Wenbo Ding": "https://ssr-group.net",
+    "Dantong Niu": "https://dantong88.github.io",
+    "Gireeja Ranade": "https://gireejar.github.io",
+    "Anant Sahai": "https://anantsahai.com",
+    "Chancharik Mitra": "https://chancharikmitra.github.io",
+    "Kian Hosseinkhani": "https://kianhk6.github.io", 
+    "Mehran Aghabozorgi": "https://sfuapex.ca/author/mehran-aghabozorgi/", 
+    "Ke Li": "https://www.sfu.ca/~keli/",
+    "Hannaneh Hajishirzi": "https://hannaneh.ai",
+    "Nouha Dziri": "https://nouhadziri.github.io",
 
   },
 
   // news: [
-  //   { date: "2026-11", text: `Applying to PhD programs for Fall 2027 - happy to chat about research!`, highlight: true },
-  //   { date: "2026-05", text: `Three papers accepted to <b>NeurIPS 2026</b> workshops.` },
+  //   { date: "2026-05", text: `Three papers accepted to <b>NeurIPS 2026</b> workshops.`, highlight: true },
   //   { date: "2026-05", text: `Started a summer internship at <b>Meta</b>.` },
   //   { date: "2025-09", text: `One paper accepted to <b>NeurIPS 2025</b>.` },
   //   { date: "2025-06", text: `One paper accepted to <b>IROS 2025</b>.` },
@@ -106,11 +113,10 @@ window.SITE = {
   // },
 
   /* Publications
-     - authors: use your exact profile.name (or pubName below) to get highlighted;
-       append "*" for equal contribution, "†" for equal advising.
+     - authors: "*", "†".
      - tags drive the filter chips. selected:true puts it in "Selected".
      - image/video: teaser media (16:10). Leave empty for a placeholder.
-       videoLabels: optional [[seconds, "text"], …] corner tag synced to the video. */
+       videoLabels: optional [[seconds, "text"], ...] corner tag synced to the video. */
   pubName: "Ken J. Zheng",
   publications: [
     {
@@ -126,8 +132,8 @@ window.SITE = {
       tldr: "Improves VLA action selection using a lightweight verifier trained on deployment rollouts, boosting manipulation success without expensive verification.",
       image: "assets/teasers/hdh.jpg",
       video: "assets/teasers/hdh.mp4",
-      // corner tag per segment — printed by tools/make_teaser.py (speed vs. real time; sources are already 2×)
-      videoLabels: [[0, "method"], [2.32, "real robot · 4×"], [5.13, "6×"], [8.34, "7×"]],
+      // corner tag per segment — printed by tools/make_teaser.py (speed vs. real time; sources are already 2x)
+      videoLabels: [[0, "method"], [2.32, "4x"], [5.13, "6x"], [8.34, "7x"]],
       links: { project: "https://wen-hanhsieh.github.io/hdh/", pdf: "https://arxiv.org/pdf/2611.14834", arxiv: "https://arxiv.org/abs/2611.14834", code: "https://github.com/Wen-HanHsieh/hdh_real" },
       bibtex: `@misc{hsieh2026learninglowlatencyactionverification,
       title={Learning Low-Latency Action Verification for Frozen Vision-Language-Action Models}, 
@@ -152,14 +158,14 @@ window.SITE = {
       image: "assets/teasers/pair.jpg",
       video: "assets/teasers/pair.mp4",
       // corner tag per segment — printed by tools/make_teaser.py
-      videoLabels: [[0, "method"], [2.32, "real robot · 4×"], [4.18, "3×"], [6.16, "4×"]],
+      videoLabels: [[0, "method"], [2.32, "4x"], [4.18, "3x"], [6.16, "4x"]],
       links: { project: "https://kianhk6.github.io/PAIR/", pdf: "#", arxiv: "#", code: "#" },
       bibtex: ``,
     },
     {
-      id: "attention-icl-robustness",
+      id: "attention",
       title: "Not All Attention Is Created Equal: Robustness of In-Context Learning Across Attention Mechanisms",
-      authors: ["Joshua Lu", "Ken Zheng", "Lenci Ni", "Tiger Zhang", "William Li", "Gireeja Ranade", "Anant Sahai"],
+      authors: ["Ken Zheng", "Joshua Lu", "Lenci Ni", "Tiger Zhang", "William Li", "Gireeja Ranade", "Anant Sahai"],
       venue: "Preprint",
       venueNote: "",
       year: 2026,
@@ -170,6 +176,32 @@ window.SITE = {
       image: "assets/teasers/attention.jpg", // query MSE under six prompt/query shifts
       links: { pdf: "#", arxiv: "#", code: "#" },
       bibtex: ``,
+    },
+    {
+      id: "headlight",
+      title: "Targeted Adaptation of World-Action Models via Interaction and Motion Heads",
+      authors: ["Yuze Zhu", "Jacky Li", "Yusen Luo", "Ken J. Zheng", "Chancharik Mitra", "Trevor Darrell", "Roei Herzig"],
+      venue: "Preprint",
+      venueNote: "",
+      year: 2026,
+      award: "",
+      selected: false,
+      tags: [],
+      tldr: "Fine-tuning specialized Next-Interaction and Motion attention-heads families (1.1% of parameters) in WAMs beats full fine-tuning and LoRA on unseen tasks.",
+      image: "assets/teasers/headlight.jpg",
+      video: "assets/teasers/headlight.mp4",
+      // overview figure, then 5 keyframes from each of three unseen-task rollouts (project page has no videos)
+      videoLabels: [[0, "method"], [2.35, "swap plushies"], [5.15, "lemon drawer"], [7.95, "lemon plate"]],
+      links: { project: "https://headlight-wam.github.io", pdf: "https://arxiv.org/pdf/2611.33963", arxiv: "https://arxiv.org/abs/2611.33963", code: "#"},
+      bibtex: `@misc{zhu2026targetedadaptationworldactionmodels,
+      title={Targeted Adaptation of World-Action Models via Interaction and Motion Heads}, 
+      author={Yuze Zhu and Jacky Li and Yusen Luo and Ken Jiankun Zheng and Chancharik Mitra and Trevor Darrell and Roei Herzig},
+      year={2026},
+      eprint={2611.33963},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2611.33963}, 
+}`,
     },
     {
       id: "rococo",
@@ -185,7 +217,7 @@ window.SITE = {
       image: "assets/teasers/rococo.jpg",
       video: "assets/teasers/rococo.mp4",
       // blind completions from the paper's qualitative figure (wires top, cracks bottom)
-      videoLabels: [[0, "occluded input"], [1.35, "ROCOCO · blind"], [3.25, "ground truth"]],
+      videoLabels: [[0, "occluded input"], [1.35, "ROCOCO blind"], [3.25, "ground truth"]],
       links: { pdf: "https://arxiv.org/pdf/2610.29177", arxiv: "https://arxiv.org/abs/2610.29177", code: "https://github.com/kenzhengjk/ROCOCO" },
       bibtex: `@misc{zheng2026rococorobustoutlinecompletion,
       title={ROCOCO: Robust Outline Completion of Occluded Curvilinear Objects}, 
@@ -258,8 +290,8 @@ window.SITE = {
       tldr: "Enables low-cost visuotactile teleoperation by combining robust hand tracking with closed-loop pneumatic tactile feedback, achieving 91% task success at just $39 hardware cost.",
       image: "assets/teasers/airtouch.jpg",
       video: "assets/teasers/airtouch.mp4",
-      // demos cropped from the presentation video, played 1.5× (source speed unknown → task labels, no speed)
-      videoLabels: [[0, "method"], [2.32, "finger mapping"], [4.51, "tactile feedback"], [6.69, "teleop · towel fold"]],
+      // demos cropped from the presentation video, played 1.5x (source speed unknown → task labels, no speed)
+      videoLabels: [[0, "method"], [2.32, "finger mapping"], [4.51, "tactile feedback"], [6.69, "towel fold"]],
       links: { paper: "https://ieeexplore.ieee.org/document/11247770", code: "https://github.com/huangyan28/AirTouch" },
       bibtex: `@INPROCEEDINGS{11247770,
       author={Li, Shoujie and Li, Xingting and Huang, Yan and Zheng, Ken Jiankun and Yu, Ran and Wang, Xueqian and Ding, Wenbo},
@@ -306,7 +338,7 @@ window.SITE = {
   ],
 
   service: [
-    { year: "2026", title: "Reviewer", detail: "ICRA, IROS, NeurIPS Workshops" },
+    { year: "2025-now", title: "Reviewer", detail: "ICRA, IROS, NeurIPS Workshops" },
   ],
 
   // // Closing line in the footer contact block
