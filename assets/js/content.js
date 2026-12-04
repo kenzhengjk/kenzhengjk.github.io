@@ -1,5 +1,5 @@
 /* ==========================================================================
-   content.js — ALL of your site's content lives here.
+   content.js — Site's content
    --------------------------------------------------------------------------
    • Edit this file only; the layout/rendering code never needs to change.
    • Strings are rendered as HTML, so you can use <a>, <em>, <b> inline.
@@ -56,24 +56,24 @@ window.SITE = {
     ],
   },
 
-  // Optional: link co-author names anywhere they appear in publications
+  // Link co-author names
   people: {
-    "Trevor Darrell": "https://people.eecs.berkeley.edu/~trevor/",
-    "Roei Herzig": "https://roeiherz.github.io",
-    "David M. Chan": "https://dchan.cc",
-    "Wen-Han Hsieh": "https://wen-hanhsieh.github.io",
-    "Dawn Song": "https://dawnsong.io",
-    "Yiyou Sun": "https://sunyiyou.github.io", 
-    "Wenbo Ding": "https://ssr-group.net",
-    "Dantong Niu": "https://dantong88.github.io",
-    "Gireeja Ranade": "https://gireejar.github.io",
-    "Anant Sahai": "https://anantsahai.com",
-    "Chancharik Mitra": "https://chancharikmitra.github.io",
-    "Kian Hosseinkhani": "https://kianhk6.github.io", 
-    "Mehran Aghabozorgi": "https://sfuapex.ca/author/mehran-aghabozorgi/", 
-    "Ke Li": "https://www.sfu.ca/~keli/",
-    "Hannaneh Hajishirzi": "https://hannaneh.ai",
-    "Nouha Dziri": "https://nouhadziri.github.io",
+    // "Trevor Darrell": "https://people.eecs.berkeley.edu/~trevor/",
+    // "Roei Herzig": "https://roeiherz.github.io",
+    // "David M. Chan": "https://dchan.cc",
+    // "Wen-Han Hsieh": "https://wen-hanhsieh.github.io",
+    // "Dawn Song": "https://dawnsong.io",
+    // "Yiyou Sun": "https://sunyiyou.github.io", 
+    // "Wenbo Ding": "https://ssr-group.net",
+    // "Dantong Niu": "https://dantong88.github.io",
+    // "Gireeja Ranade": "https://gireejar.github.io",
+    // "Anant Sahai": "https://anantsahai.com",
+    // "Chancharik Mitra": "https://chancharikmitra.github.io",
+    // "Kian Hosseinkhani": "https://kianhk6.github.io", 
+    // "Mehran Aghabozorgi": "https://sfuapex.ca/author/mehran-aghabozorgi/", 
+    // "Ke Li": "https://www.sfu.ca/~keli/",
+    // "Hannaneh Hajishirzi": "https://hannaneh.ai",
+    // "Nouha Dziri": "https://nouhadziri.github.io",
 
   },
 
@@ -203,6 +203,30 @@ window.SITE = {
       url={https://arxiv.org/abs/2611.33963}, 
 }`,
     },
+    {
+      id: "cleo",
+      title: "Cléo: From Robot-Use To Robot-Dev Agents",
+      authors: ["Junyi Zhang", "Wenli Xiao", "Zihan Wang", "Jiaxin Ge", "Chuyao Fu", "Haozhe Jiang", "Ken Zheng", "Shaofeng Yin", "Xiuyu Li", "Pieter Abbeel", "Guanya Shi", "Trevor Darrell", "Angjoo Kanazawa", "Haiwen Feng"],
+      venue: "Blog Post",
+      venueNote: "",
+      year: 2026,
+      award: "",
+      selected: false,
+      tags: [],
+      tldr: "Robot-dev agents build the sim environment, generate data, and train a fast policy themselves; Cléo yields agile, reactive, precise, forceful robots with zero task-specific human demos.",
+      image: "assets/teasers/cleo.jpg",
+      video: "assets/teasers/cleo.mp4",
+      // pipeline figure (captured animated from the blog), then the blog's hero clips (sources are 1x); tag = speed vs. real time
+      videoLabels: [[0, "method"], [2.52, "six-arm cups 3x"], [5.18, "air hockey 1x"], [8.13, "juggling 1x"], [10.78, "pin insertion 2x"]],
+      links: { project: "https://cleo.blog" },
+      bibtex: `@misc{cleo,
+      title={Cl{\\'e}o: From Robot-Use To Robot-Dev Agents},
+      author={Zhang, Junyi and Xiao, Wenli and Wang, Zihan and Ge, Jiaxin and Fu, Chuyao and Jiang, Haozhe and Zheng, Ken and Yin, Shaofeng and Li, Xiuyu and Abbeel, Pieter and Shi, Guanya and Darrell, Trevor and Kanazawa, Angjoo and Feng, Haiwen},
+      howpublished={\\url{https://cleo.blog/}},
+      note={Blog post},
+      year={2026}
+}`,
+    }, 
     {
       id: "rococo",
       title: "ROCOCO: Robust Outline Completion of Occluded Curvilinear Objects",

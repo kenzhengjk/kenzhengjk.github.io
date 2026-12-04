@@ -85,7 +85,7 @@
   const SECTIONS = [
     { id: "news", title: "News", nav: "news", ok: () => has(S.news), meta: () => `${S.news.length} updates`, render: renderNews },
     // { id: "research", title: "Research", nav: "research", ok: () => S.research && (S.research.statement || has(S.research.themes)), render: renderResearch },
-    { id: "publications", title: "Publications", nav: "research", ok: () => has(S.publications), meta: () => ``, render: renderPubs },
+    { id: "publications", title: "Projects", nav: "research", ok: () => has(S.publications), meta: () => ``, render: renderPubs },
     { id: "projects", title: "Projects", nav: "projects", ok: () => has(S.projects), render: renderProjects },
     { id: "experience", title: "Experience", nav: "experience", ok: () => has(S.experience), render: renderExperience },
     { id: "teaching", title: "Teaching", nav: "teaching", ok: () => has(S.teaching), render: renderTeaching },
@@ -258,7 +258,6 @@
       <div class="wrap foot-in">
         <div class="foot-fine">
           <span>© ${new Date().getFullYear()} ${esc(P.name)}</span>
-          <span>last updated ${esc(updated)}</span>
           <a href="#top">back to top ↑</a>
         </div>
       </div>`;
