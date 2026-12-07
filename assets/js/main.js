@@ -218,8 +218,8 @@
   }
 
   function renderExperience() {
-    const order = ["education", "research & industry"];
-    const names = { education: "Education", experience: "Research & Industry"};
+    const order = ["experience", "education"];
+    const names = { education: "Education", experience: "Selected Experience"};
     const groups = {};
     S.experience.forEach((x) => (groups[x.type || "research"] ||= []).push(x));
     const keys = [...order.filter((k) => groups[k]), ...Object.keys(groups).filter((k) => !order.includes(k))];

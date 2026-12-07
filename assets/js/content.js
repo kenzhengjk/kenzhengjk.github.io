@@ -232,7 +232,7 @@ window.SITE = {
       title: "ROCOCO: Robust Outline Completion of Occluded Curvilinear Objects",
       authors: ["Ken Zheng", "Jaimyn Drake"],
       venue: "NeurIPS 2026",
-      venueNote: "Workshop: New in Machine Learning",
+      venueNote: "New in Machine Learning Workshop",
       year: 2026,
       award: "",
       selected: false,
@@ -258,7 +258,7 @@ window.SITE = {
       title: "Viva La Vida: Verification and Accumulation Failures in Multi-Agent Proof Search",
       authors: ["Benji Xu", "Ken Zheng", "Noah Han"],
       venue: "NeurIPS 2026",
-      venueNote: "Workshop: Mathematical Reasoning and AI",
+      venueNote: "Mathematical Reasoning and AI Workshop",
       year: 2026,
       award: "",
       selected: false,
@@ -349,11 +349,12 @@ window.SITE = {
     { type: "experience", org: "Simons Institute for the Theory of Computing (SITC)", role: "Undergraduate Researcher", detail: "Advised by Prof. Dawn Song: LLM post-training and evaluation.", dates: "2024 — 2025", logo: "./assets/img/sitc.png" },
     { type: "experience", org: "Smart Sensing & Robotics (SSR)", role: "Visiting Researcher", detail: "Advised by Prof. Wenbo Ding: 🦾 and MARL.", dates: "2024 — 2025", logo: "./assets/img/thu.png" },
     { type: "experience", org: "Microsoft", role: "Machine Learning Intern", detail: `MSR AI for Science: contributed to synthetic data generation and training for <a href="https://www.nature.com/articles/s41467-024-53632-4">TamGen</a>'s compound decoder.`, dates: "Summer 2024", logo: "./assets/img/msft.png" },
+    { type: "experience", org: "TED Conferences", role: "TEDx Speaker", detail: `<a href="https://www.youtube.com/watch?v=HPUa5JfDUMo">A Language Without an Alphabet</a>.`, dates: "Summer 2022", logo: "./assets/img/ted.png" },
   ],
 
   teaching: [
     { code: "EECS 126", title: "Probability and Random Processes", role: `Co-Head Teaching Assistant with Prof Kannan Ramchandran.`, term: "Spring 2026", url: "https://www2.eecs.berkeley.edu/Courses/EECS126/" },
-    { code: "EECS 16A", title: "Foundations of Signals, Dynamical Systems, and Information Processing", role: `Teaching Assistant with Prof Babak Ayazifar.`, term: "Spring - Fall 2025", url: "https://www2.eecs.berkeley.edu/Courses/EE66/" },
+    { code: "EECS 16A", title: "Signals, Dynamical Systems, and Information Processing", role: `Teaching Assistant with Prof Babak Ayazifar.`, term: "Spring - Fall 2025", url: "https://www2.eecs.berkeley.edu/Courses/EE66/" },
   ],
 
   honors: [
