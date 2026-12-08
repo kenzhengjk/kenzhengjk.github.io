@@ -192,7 +192,7 @@ window.SITE = {
       video: "assets/teasers/headlight.mp4",
       // overview figure, then 5 keyframes from each of three unseen-task rollouts (project page has no videos)
       videoLabels: [[0, "method"], [2.35, "swap plushies"], [5.15, "lemon drawer"], [7.95, "lemon plate"]],
-      links: { project: "https://headlight-wam.github.io", pdf: "https://arxiv.org/pdf/2611.33963", arxiv: "https://arxiv.org/abs/2611.33963", code: "#"},
+      links: { project: "https://headlight-wam.github.io", pdf: "https://arxiv.org/pdf/2611.33963", arxiv: "https://arxiv.org/abs/2611.33963", code: "https://github.com/sunrise-yuze/HeadLight"},
       bibtex: `@misc{zhu2026targetedadaptationworldactionmodels,
       title={Targeted Adaptation of World-Action Models via Interaction and Motion Heads}, 
       author={Yuze Zhu and Jacky Li and Yusen Luo and Ken Jiankun Zheng and Chancharik Mitra and Trevor Darrell and Roei Herzig},
