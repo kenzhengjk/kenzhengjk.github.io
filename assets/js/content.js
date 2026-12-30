@@ -28,7 +28,7 @@ window.SITE = {
   },
 
   profile: {
-    name: "Ken Zheng",
+    name: "Ken Zheng", 
     altName: "",
     role: "Undergrad @ UC Berkeley EECS",
     // affiliation: "UC Berkeley",
