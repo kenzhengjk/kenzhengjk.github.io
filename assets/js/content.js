@@ -33,7 +33,7 @@ window.SITE = {
     role: "Undergrad @ UC Berkeley EECS",
     // affiliation: "UC Berkeley",
     status: "",
-    photo: "./assets/img/ken.jpg", // e.g. "assets/img/portrait.jpg" (4:5 works best)
+    photo: "./assets/img/pfp.jpg", // e.g. "assets/img/portrait.jpg" (4:5 works best)
     detectionLabel: "carioca",
     email: "kenzhengjk@berkeley.edu",
     location: "Berkeley, CA",
